@@ -16,7 +16,7 @@ from PIL import Image
 
 PKG_ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_WEIGHTS = PKG_ROOT / "runs0/1203_y26n_v5/weights/best.pt"
-DEFAULT_LABELS = PKG_ROOT / "dataset2/labels.txt"
+DEFAULT_LABELS = PKG_ROOT / "data/dataset4/labels.txt"
 DEFAULT_CROP_HW = (384, 640)
 IMAGE_SUFFIXES = (".png", ".jpg", ".jpeg", ".bmp", ".webp", ".tif", ".tiff")
 LABELME_VERSION = "5.0.1"
