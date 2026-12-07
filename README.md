@@ -83,7 +83,7 @@ python tools\train.py --config configs\train_dataset4_y26n.yaml --resume runs0\1
 当前配置要点：warm start 自 `runs0/1203_y26n_epv3/weights/best.pt`，AdamW，
 `lr0=3e-5`、`lrf=0.01`、cosine，batch 32，`rect: true`，`cls_pw: 0.3`，
 `patience: 15`。数据增强只保留平移 0.15 / 缩放 0.2 / 水平翻转 0.3 / HSV(S 0.2, V 0.3)；
-`mosaic/mixup/copy_paste/erasing` 在 `rect: true` 的 PNG-mask 数据集上本就不生效，保持 0。
+`mosaic/mixup/copy_paste/erasing` 保持 0。
 
 ## 6. 训练结果
 
