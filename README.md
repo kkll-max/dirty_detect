@@ -16,7 +16,6 @@
 ## 2. 仓库内容
 
 ```text
-.
 ├── configs/
 │   ├── data_dataset4.yaml        # 数据路径、crop_hw、6 类类别名
 │   └── train_dataset4_y26n.yaml  # 模型、优化器、增强、早停、输出
