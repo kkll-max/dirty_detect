@@ -1,0 +1,7 @@
+data
+dataset4
+data.zip
+runs0/**/weights/*
+!runs0/**/weights/best.pt
+!runs0/**/weights/last.pt
+!runs0/**/weights/best.onnx

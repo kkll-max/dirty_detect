@@ -1,0 +1,51 @@
+model: runs0/1203_y26n_epv3/weights/best.pt
+data: configs/data_dataset4.yaml
+
+epochs: 60
+imgsz: 640
+rect: true
+batch: 32
+workers: 4
+device: 0
+save_period: 1
+
+project: runs0
+name: "1203_y26n_v5"
+seed: 42
+deterministic: false
+patience: 15
+
+# ---- 数据增强 -------------------------------------------------------------
+mosaic: 0
+mixup: 0
+close_mosaic: 0
+copy_paste: 0
+erasing: 0
+
+# 几何：只用平移 / 缩放 / 水平翻转
+translate: 0.15
+scale: 0.2
+degrees: 0.0
+shear: 0.0
+perspective: 0.0
+fliplr: 0.3
+flipud: 0.0
+
+# 颜色
+hsv_h: 0.0
+hsv_s: 0.2
+hsv_v: 0.3
+# ---------------------------------------------------------------------------
+
+optimizer: AdamW
+lr0: 0.00003
+lrf: 0.01
+cos_lr: true
+weight_decay: 0.0005
+warmup_epochs: 3.0
+cls_pw: 0.3
+amp: true
+cache: false
+plots: true
+save: true
+val: true

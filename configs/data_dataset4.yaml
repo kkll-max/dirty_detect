@@ -1,0 +1,14 @@
+path: dataset4
+train: images/train
+val: images/val
+masks_dir: masks
+crop_hw: [384, 640]
+nc: 6
+names:
+  0: clean
+  1: dirt_dot
+  2: glare
+  3: water
+  4: grass_residue
+  5: glare_dot
+
