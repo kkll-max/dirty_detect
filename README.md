@@ -37,8 +37,6 @@
 ├── runs0/
 │   ├── 1203_y26n_epv3/           # 首次完整训练（38 epoch）
 │   └── 1203_y26n_v5/             # 从 epv3 best 热启动（35 epoch，早停）
-├── data/                         # 校准集与逐类复核目录（不进库）
-├── data.zip                      # 完整数据集归档（不进库）
 └── environment.yml
 ```
 
